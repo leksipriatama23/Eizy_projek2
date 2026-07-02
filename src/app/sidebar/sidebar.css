@@ -1,0 +1,121 @@
+/* =========================
+   DARK MODE
+========================= */
+
+body.dark-mode {
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+body.dark-mode .content-wrapper {
+    background:
+        radial-gradient(circle at top right,
+        rgba(59,130,246,.25),
+        transparent 30%),
+
+        radial-gradient(circle at bottom left,
+        rgba(168,85,247,.25),
+        transparent 30%),
+
+        linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b,
+        #0f172a);
+}
+
+body.dark-mode .main-header {
+    background: linear-gradient(
+        90deg,
+        #1e293b,
+        #334155
+    ) !important;
+}
+
+body.dark-mode .main-sidebar {
+    background: linear-gradient(
+        180deg,
+        #0f172a,
+        #1e293b
+    ) !important;
+}
+
+body.dark-mode .card,
+body.dark-mode .small-box,
+body.dark-mode .info-box {
+    background: rgba(30,41,59,.85) !important;
+    color: white !important;
+}
+
+body.dark-mode table {
+    color: white !important;
+}
+
+body.dark-mode .form-control {
+    background: #1e293b !important;
+    color: white !important;
+}
+
+
+/* =========================
+   LIGHT MODE
+========================= */
+
+body:not(.dark-mode) {
+    background: #eef5ff;
+    color: #1e293b;
+}
+
+body:not(.dark-mode) .content-wrapper {
+    background:
+        radial-gradient(circle at top right,
+        rgba(59,130,246,.15),
+        transparent 35%),
+
+        radial-gradient(circle at bottom left,
+        rgba(14,165,233,.15),
+        transparent 35%),
+
+        linear-gradient(
+        135deg,
+        #f8fbff,
+        #dbeafe,
+        #eff6ff);
+}
+
+body:not(.dark-mode) .main-header {
+    background: linear-gradient(
+        90deg,
+        #3b82f6,
+        #60a5fa
+    ) !important;
+}
+
+body:not(.dark-mode) .main-sidebar {
+    background: linear-gradient(
+        180deg,
+        #ffffff,
+        #e2e8f0
+    ) !important;
+}
+
+body:not(.dark-mode) .card,
+body:not(.dark-mode) .small-box,
+body:not(.dark-mode) .info-box {
+    background: rgba(255,255,255,.85) !important;
+    color: #1e293b !important;
+}
+
+body:not(.dark-mode) table {
+    color: #1e293b !important;
+}
+
+body:not(.dark-mode) .table thead th {
+    background: #bfdbfe !important;
+    color: #1e293b !important;
+}
+
+body:not(.dark-mode) .form-control {
+    background: white !important;
+    color: #1e293b !important;
+}

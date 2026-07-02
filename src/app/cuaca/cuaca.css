@@ -1,0 +1,58 @@
+/* Tambahkan CSS ini di file style.component.css atau style global */
+
+.weather-card {
+  border-radius: 20px !important;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.15) !important;
+}
+
+.weather-card .alert-badge {
+  background: #e74c3c !important;
+  color: white !important;
+  padding: 4px 16px !important;
+  border-radius: 20px !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+  display: inline-block !important;
+}
+
+/* Scroll untuk hourly forecast */
+.overflow-auto::-webkit-scrollbar {
+  height: 6px;
+}
+
+.overflow-auto::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.overflow-auto::-webkit-scrollbar-thumb {
+  background: #bdc3c7;
+  border-radius: 10px;
+}
+
+/* Table styling */
+.table-borderless tbody tr:hover {
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.table-borderless tbody tr:last-child {
+  border-bottom: none !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .weather-card .col-md-7 {
+    padding: 20px !important;
+  }
+  
+  .weather-city {
+    font-size: 22px !important;
+  }
+  
+  .weather-card .d-flex .ml-3 span:first-child {
+    font-size: 3.5rem !important;
+  }
+}
